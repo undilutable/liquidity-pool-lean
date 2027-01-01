@@ -1,0 +1,9 @@
+name = "liquidity-pool-lean"
+defaultTargets = ["LiquidityPool", "difftest"]
+
+[[lean_lib]]
+name = "LiquidityPool"
+
+[[lean_exe]]
+name = "difftest"
+root = "DiffTest"

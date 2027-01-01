@@ -1,0 +1,11 @@
+[package]
+name = "difftest"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+raydium-cp-swap = { git = "https://github.com/raydium-io/raydium-cp-swap", rev = "4de13496fb3d80a69265cc9765f497f13a877908", features = ["no-entrypoint"] }
+
+[profile.release]
+overflow-checks = true
